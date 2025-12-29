@@ -1,13 +1,22 @@
-import React from  "react";
-import Book from "./Component/Nod.jsx";
+import 'bootstrap/dist/css/bootstrap.min.css'
+import Navbar from "./Component/Navbar.jsx";
+import Hero from "./Component/Hero.jsx";
+import About from "./Component/About";
+import Skills from "./Component/Skills";
+import Projects from "./Component/Projects";
+import Contact from "./Component/Contact";
 
-export default  function App(){
-  return(
-    <div>
-      <Book />
-
-    </div>
-
-
+function App() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <About />
+      <Skills />
+      <Projects />
+      <Contact />
+    </>
   );
 }
+
+export default App;
